@@ -1,0 +1,19 @@
+name: shop
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: ecommerce
+  tags:
+    - ecommerce
+    - shopping
+    - shopify
+    - catalog
+    - remote
+about:
+  title: Shop
+  description: "Shop across millions of stores: find products, check out with Shop Pay, and track orders."
+  icon: https://cdn.shopify.com/b/shopify-brochure2-assets/eb0083c5112fdc9e856fc597b047f3d2.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.shop.com/
